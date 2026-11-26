@@ -1,0 +1,51 @@
+##### Dataset: disk_textbook (head=50, cylinders=200, direction=up) #####
+
+== FCFS ==
+Path: 50 -> 95 -> 180 -> 34 -> 119 -> 11 -> 123 -> 62 -> 64
+Total head movement=644  Avg seek per request=80.5
+
+== SSTF ==
+Path: 50 -> 62 -> 64 -> 34 -> 11 -> 95 -> 119 -> 123 -> 180
+Total head movement=236  Avg seek per request=29.5
+
+== SCAN ==
+Path: 50 -> 62 -> 64 -> 95 -> 119 -> 123 -> 180 -> 199 -> 34 -> 11
+Total head movement=337  Avg seek per request=42.12
+
+== C-SCAN ==
+Path: 50 -> 62 -> 64 -> 95 -> 119 -> 123 -> 180 -> 199 -> 0 -> 11 -> 34
+Total head movement=382  Avg seek per request=47.75
+
+== LOOK ==
+Path: 50 -> 62 -> 64 -> 95 -> 119 -> 123 -> 180 -> 34 -> 11
+Total head movement=299  Avg seek per request=37.38
+
+== C-LOOK ==
+Path: 50 -> 62 -> 64 -> 95 -> 119 -> 123 -> 180 -> 11 -> 34
+Total head movement=322  Avg seek per request=40.25
+
+##### Dataset: disk_heavy (head=120, cylinders=200, direction=up) #####
+
+== FCFS ==
+Path: 120 -> 86 -> 147 -> 91 -> 177 -> 94 -> 150 -> 102 -> 175 -> 130 -> 20 -> 18 -> 40 -> 115 -> 19 -> 10
+Total head movement=856  Avg seek per request=57.07
+
+== SSTF ==
+Path: 120 -> 115 -> 102 -> 94 -> 91 -> 86 -> 130 -> 147 -> 150 -> 175 -> 177 -> 40 -> 20 -> 19 -> 18 -> 10
+Total head movement=292  Avg seek per request=19.47
+
+== SCAN ==
+Path: 120 -> 130 -> 147 -> 150 -> 175 -> 177 -> 199 -> 115 -> 102 -> 94 -> 91 -> 86 -> 40 -> 20 -> 19 -> 18 -> 10
+Total head movement=268  Avg seek per request=17.87
+
+== C-SCAN ==
+Path: 120 -> 130 -> 147 -> 150 -> 175 -> 177 -> 199 -> 0 -> 10 -> 18 -> 19 -> 20 -> 40 -> 86 -> 91 -> 94 -> 102 -> 115
+Total head movement=393  Avg seek per request=26.2
+
+== LOOK ==
+Path: 120 -> 130 -> 147 -> 150 -> 175 -> 177 -> 115 -> 102 -> 94 -> 91 -> 86 -> 40 -> 20 -> 19 -> 18 -> 10
+Total head movement=224  Avg seek per request=14.93
+
+== C-LOOK ==
+Path: 120 -> 130 -> 147 -> 150 -> 175 -> 177 -> 10 -> 18 -> 19 -> 20 -> 40 -> 86 -> 91 -> 94 -> 102 -> 115
+Total head movement=329  Avg seek per request=21.93

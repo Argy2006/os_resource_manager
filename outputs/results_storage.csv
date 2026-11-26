@@ -1,0 +1,13 @@
+dataset,algorithm,total_movement,avg_seek
+disk_textbook,FCFS,644,80.5
+disk_textbook,SSTF,236,29.5
+disk_textbook,SCAN,337,42.12
+disk_textbook,C-SCAN,382,47.75
+disk_textbook,LOOK,299,37.38
+disk_textbook,C-LOOK,322,40.25
+disk_heavy,FCFS,856,57.07
+disk_heavy,SSTF,292,19.47
+disk_heavy,SCAN,268,17.87
+disk_heavy,C-SCAN,393,26.2
+disk_heavy,LOOK,224,14.93
+disk_heavy,C-LOOK,329,21.93
